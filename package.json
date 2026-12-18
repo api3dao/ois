@@ -33,7 +33,7 @@
     "update-fixtures": "ts-node --transpileOnly ./dev-scripts/update-fixtures.ts"
   },
   "devDependencies": {
-    "@api3/eslint-plugin-commons": "^3.1.1",
+    "@api3/eslint-plugin-commons": "^4.0.0",
     "@changesets/cli": "^2.29.8",
     "@types/jest": "^30.0.0",
     "@types/lodash": "^4.17.23",
